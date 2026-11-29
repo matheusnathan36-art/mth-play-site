@@ -1,7 +1,7 @@
 ---
 title: "skate. acaba com temporadas, passe de batalha e Tix a partir de 1º de dezembro"
 description: "A Temporada 5 é a última do jogo de skate da EA. O update 0.33.1 traz o modo S.K.A.T.E., chat por proximidade e novos picos em San Vansterdam."
-date: 2026-11-29T10:40:00-03:00
+date: 2026-11-29T10:21:00-03:00
 type: noticia
 category: geral
 author: equipe-mth-play

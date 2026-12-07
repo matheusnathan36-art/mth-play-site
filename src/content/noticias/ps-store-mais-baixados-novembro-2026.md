@@ -1,7 +1,7 @@
 ---
 title: "GTA 6 é o jogo mais baixado da PS Store em novembro; Warzone lidera entre os gratuitos"
 description: "A Sony divulgou o ranking oficial de downloads de novembro: GTA VI ficou em 1º no PS5 nos EUA e na Europa, à frente de Call of Duty: Modern Warfare 4 e EA Sports FC 27."
-date: 2026-12-07T19:30:00-03:00
+date: 2026-12-07T19:25:00-03:00
 type: noticia
 category: playstation
 author: equipe-mth-play

@@ -1,7 +1,7 @@
 ---
 title: "Minecraft Deep Freeze já está no ar: atualização gratuita traz cavernas de gelo e o zumbi Frostbite"
 description: "O último drop de 2026 chegou nesta terça (8 de dezembro) no Java e no Bedrock, com o novo bioma de cavernas de gelo, o mob Frostbite, bolas de gelo, o efeito Congelamento e novos blocos de construção."
-date: 2026-12-08T20:20:00-03:00
+date: 2026-12-08T20:15:00-03:00
 type: noticia
 category: geral
 author: equipe-mth-play

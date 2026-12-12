@@ -1,7 +1,7 @@
 ---
 title: "The Simpsons: Hit & Run vai voltar: remaster chega no meio de 2027 ao PS5, Xbox, Switch 2 e PC"
 description: "Anunciado no The Game Awards 2026, o clássico de 2003 foi refeito pela Beenox e sai pela Activision. Já dá para colocar na lista de desejos da Steam."
-date: 2026-12-12T12:45:00-03:00
+date: 2026-12-12T12:42:00-03:00
 type: noticia
 category: lancamentos
 author: equipe-mth-play

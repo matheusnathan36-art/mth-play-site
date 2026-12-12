@@ -1,7 +1,7 @@
 ---
 title: "BioShock Memento Mori é revelado no The Game Awards, e remake do primeiro BioShock chega antes, em 2028"
 description: "A 2K finalmente mostrou o novo BioShock, ainda sem data, e anunciou um remake do jogo original para PS5, Xbox Series e PC. BioShock: Legacy Collection também foi lançado."
-date: 2026-12-12T12:55:00-03:00
+date: 2026-12-12T12:43:00-03:00
 type: noticia
 category: lancamentos
 author: equipe-mth-play
